@@ -1,13 +1,6 @@
-<!DOCTYPE html>
-    <html>
-    <head>
-      <meta charset='utf-8'>
-      <meta name='viewport' content='width=device-width'>
-      <title>Privacy Policy</title>
-      <style> body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; padding:1em; } </style>
-    </head>
-    <body>
-    <strong>Privacy Policy</strong> <p>
+# **Privacy Policy**
+
+
 CIZMI built the "№1- Рыбалка.Байки" app as
 a Free app. This SERVICE is provided by
 CIZMI at no cost and is intended for use as
