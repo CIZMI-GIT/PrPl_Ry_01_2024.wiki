@@ -1,7 +1,7 @@
 # **Privacy Policy**
 
 
-CIZMI built the "№1- Рыбалка.Байки" app as
+CIZMI built the "Рыбалка:сборник историй и баек" app as
 a Free app. This SERVICE is provided by
 CIZMI at no cost and is intended for use as
 is.
@@ -18,7 +18,7 @@ anyone except as described in this Privacy Policy.
 </p> <p>
 The terms used in this Privacy Policy have the same meanings
 as in our Terms and Conditions, which are accessible at
-"№1- Рыбалка.Байки" unless otherwise defined in this Privacy Policy.
+"Рыбалка:сборник историй и баек" unless otherwise defined in this Privacy Policy.
 </p> <p><strong>Information Collection and Use</strong></p> <p>
 For a better experience, while using our Service, we
 may require you to provide us with certain personally
